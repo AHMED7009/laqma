@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لقمة | اطلب وجبتك</title><meta name="description" content="قائمة وجبات لقمة وطلب عبر واتساب.">
+<link rel="stylesheet" href="style.css"><script src="menu.js" defer></script><script src="app.js" defer></script>
+</head>
+<body data-page="menu">
+<a class="skip" href="#menu">انتقل إلى القائمة</a>
+<header id="header"></header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> برجر، دجاج، وإضافات</div>
+      <h1 id="hero-title">الجوع له حل<span>.</span></h1>
+      <p>اختار وجبتك، زوّد الإضافات اللي تحبها،<br class="wide"> وكمّل طلبك على واتساب.</p>
+      <a href="#menu" class="btn primary hero-btn">تصفّح المنيو <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true"><small>LAQMA / THE FAST FOOD MENU</small></div>
+  </section>
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="menu-head"><div><div class="section-kicker">✦ &nbsp; اختار اللي على مزاجك</div><h2 id="menu-title">المنيو</h2></div><span class="menu-count" id="menu-count"></span></div>
+    <div class="filters" id="filters" role="group" aria-label="تصفية المنيو"></div>
+    <div class="grid" id="products"></div>
+    <noscript><p>فعّل JavaScript لتصفح المنيو وإضافة الوجبات إلى السلة.</p></noscript>
+  </section>
+</main>
+<footer id="footer"></footer><div id="cart-ui"></div>
+</body>
+</html>
